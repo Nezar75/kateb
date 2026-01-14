@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الكاتب للسجاد والمفروشات | Alkateb Carpets</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="شركة الكاتب للسجاد والمفروشات، ريادة في صناعة السجاد وتصاميم راقية تروي قصة الأناقة. Alkateb Carpets & Furnishings, luxury and quality.">
+    <meta name="keywords" content="سجاد, مفروشات, الكاتب, ليبيا, أثاث, carpets, furniture, libya, zawia">
+    <meta name="author" content="Alkateb">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome for Icons (using CDN for demo stability, or could use SVG) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://alkateb.ly/wp-content/uploads/2021/08/cropped-favicon-32x32.png">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <a href="#">
+                    <img src="alkateb_logo.png" alt="Alkateb Logo">
+                </a>
+            </div>
+
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="#hero" data-i18n="nav_home">الرئيسية</a></li>
+                    <li><a href="#about" data-i18n="nav_about">من نحن</a></li>
+                    <li><a href="#services" data-i18n="nav_products">منتجاتنا</a></li>
+                    <li><a href="#branches" data-i18n="nav_branches">فروعنا</a></li>
+                    <li><a href="#contact" data-i18n="nav_contact">اتصل بنا</a></li>
+                    <li><a href="#" id="lang-switch-btn" class="lang-switch">English</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container hero-content">
+            <h1 data-i18n="hero_title">حيث تتحوّل الخيوط إلى فن والمساحات إلى حكاية</h1>
+            <p data-i18n="hero_subtitle">الكاتب للسجاد والمفروشات .. فصة سجاد</p>
+            <a href="#services" class="btn" data-i18n="hero_btn">اكتشف مجموعتنا</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="about_title">عن الكاتب</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p data-i18n="about_text">
+                        شركة الكاتب للسجاد والمفروشات هي شركة رائدة في صناعة وتجارة السجاد والمفروشات...
+                    </p>
+                </div>
+                <div class="about-image">
+                    <!-- Placeholder using a clean carpet texture or similar if I could generic, 
+                         but for now I'll use a placeholder colored div or FontIcon if image not available.
+                         Using a div with background style representing a carpet pattern/modern interior hint. -->
+                    <div
+                        style="width:100%; height:300px; background-color:#f5f5f5; display:flex; align-items:center; justify-content:center; border-radius:10px;">
+                        <i class="fas fa-couch" style="font-size: 5rem; color: #ddd;"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="products_title">منتجاتنا</h2>
+            </div>
+            <div class="services-grid">
+                <!-- Carpets -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-scroll"></i></div>
+                    <h3 data-i18n="prod_carpets">سجاد فاخر</h3>
+                    <p data-i18n="prod_carpets_desc">تشكيلة واسعة من أرقى أنواع السجاد.</p>
+                </div>
+                <!-- Moquette -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-layer-group"></i></div>
+                    <h3 data-i18n="prod_moquette">موكيت</h3>
+                    <p data-i18n="prod_moquette_desc">تغطية شاملة ومريحة لجميع الأرضيات.</p>
+                </div>
+                <!-- Parquet -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-border-all"></i></div>
+                    <h3 data-i18n="prod_parquet">باركيه نايلون</h3>
+                    <p data-i18n="prod_parquet_desc">مظهر خشبي أنيق مع متانة عالية.</p>
+                </div>
+                <!-- Artificial Grass -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-leaf"></i></div>
+                    <h3 data-i18n="prod_grass">عشب صناعي</h3>
+                    <p data-i18n="prod_grass_desc">لمسة طبيعية خضراء تدوم طويلاً.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Branches Section -->
+    <section id="branches" class="section branches">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="branches_title">فروعنا</h2>
+            </div>
+            <div class="about-grid">
+                <!-- Branch 1: Zawia -->
+                <div class="branch-card"
+                    style="background:#fff; padding:30px; border-radius:15px; box-shadow:0 5px 30px rgba(0,0,0,0.03);">
+                    <h3 data-i18n="branch_zawia" style="margin-bottom:15px; color:var(--color-accent);">فرع الزاوية</h3>
+                    <p data-i18n="branch_zawia_addr" style="margin-bottom:20px;">مدينة الزاوية، الطريق الساحلي، شرق
+                        الإشارة الضوئية عمر المختار 500 متر.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=الكاتب+للسجاد+مدينة+الزاوية+الطريق+الساحلي"
+                        target="_blank" rel="noopener noreferrer" class="btn" data-i18n="view_map"
+                        style="font-size:0.9rem; padding:10px 25px;">عرض الموقع على الخريطة</a>
+                </div>
+                <!-- Branch 2: Sabratha -->
+                <div class="branch-card"
+                    style="background:#fff; padding:30px; border-radius:15px; box-shadow:0 5px 30px rgba(0,0,0,0.03);">
+                    <h3 data-i18n="branch_sabratha" style="margin-bottom:15px; color:var(--color-accent);">فرع صبراتة
+                    </h3>
+                    <p data-i18n="branch_sabratha_addr" style="margin-bottom:20px;">مدينة صبراتة، الطريق الساحلي، غرب
+                        الرفاهية مول 300 متر.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=ابوزبيدة+للسجاد+مدينة+صبراته+الطريق+الساحلي"
+                        target="_blank" rel="noopener noreferrer" class="btn" data-i18n="view_map"
+                        style="font-size:0.9rem; padding:10px 25px;">عرض الموقع على الخريطة</a>
+                </div>
+                <!-- Branch 3: Tripoli -->
+                <div class="branch-card"
+                    style="background:#fff; padding:30px; border-radius:15px; box-shadow:0 5px 30px rgba(0,0,0,0.03);">
+                    <h3 data-i18n="branch_tripoli" style="margin-bottom:15px; color:var(--color-accent);">فرع طرابلس
+                    </h3>
+                    <p data-i18n="branch_tripoli_addr" style="margin-bottom:20px;">مدينة طرابلس، عين زارة الكحيلي، بعد
+                        الدبلوماسي مول 800 متر.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=الكاتب+للسجاد+طرابلس+عين+زارة"
+                        target="_blank" rel="noopener noreferrer" class="btn" data-i18n="view_map"
+                        style="font-size:0.9rem; padding:10px 25px;">عرض الموقع على الخريطة</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="contact_title">تواصل معنا</h2>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt fa-2x" style="margin-bottom:15px; color:var(--color-accent);"></i>
+                    <h3 data-i18n="contact_address">العنوان</h3>
+                    <p data-i18n="contact_address_val">الزاوية، الطريق الساحلي</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone fa-2x" style="margin-bottom:15px; color:var(--color-accent);"></i>
+                    <h3 data-i18n="contact_phone">الهاتف</h3>
+                    <p style="direction: ltr;">+218 91 538 7638</p>
+                    <p style="direction: ltr;">+218 92 538 7638</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope fa-2x" style="margin-bottom:15px; color:var(--color-accent);"></i>
+                    <h3 data-i18n="contact_email">البريد الإلكتروني</h3>
+                    <p>sales@alkateb.ly</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="https://www.facebook.com/elkateb.carpet" target="_blank" rel="noopener noreferrer"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/elkateb_carpet" target="_blank" rel="noopener noreferrer"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@elkateb_carpet" target="_blank" rel="noopener noreferrer"><i
+                        class="fab fa-tiktok"></i></a>
+            </div>
+            <div class="copyright">
+                <p data-i18n="footer_rights">© 2026 الكاتب للسجاد والمفروشات. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
